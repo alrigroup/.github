@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://cdn.alrigroup.com/ALRI-SF-W.png" width="220" alt="ALRI Group Logo">
+  <img src="https://cdn.alrigroup.com/alrigroup_full-h-white.png" width="500" alt="ALRI Group Logo">
 
   # ALRI GROUP
   **"From a vision in 2020 to a multi-disciplinary tech reality."**
